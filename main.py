@@ -15,7 +15,6 @@ app.add_middleware(
 
 # Define what a "User" looks like
 class UserSchema(BaseModel):
-    name: str
     email: EmailStr
 
 @app.post("/join")
